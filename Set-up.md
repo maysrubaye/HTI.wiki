@@ -10,7 +10,7 @@ Before you get started with wordpress, make sure you have a server. I am using M
 1. download [wordpress](https://wordpress.org/download/)
 2. unzip and move the unzipped folder titled 'wordpress' to your htdocs directory
 NOTE: I am using MAMP on a mac. my htdocs is in Applications/MAMP/
-3. download and unzip this repository
+3. fork this repository and download it then unzip
 4. move the unzipped folder to ⁨htdocs⁩/⁨wordpress⁩/wp-content⁩/⁨themes⁩
 5. start your server and navigate to the server startup page
 6. follow the wordpress installation
